@@ -8,11 +8,11 @@ from notification_manager import NotificationManager
 DEPARTURE_CON_CODE = "LHR"
 data_manager = DataManager()
 
-#sheet_data = data_manager.get_destination_data()
-sheet_data = [
-    {"city": "Paris", "iataCode": "CDG", "lowestPrice": 100},
-    {"city": "Berlin", "iataCode": "BER", "lowestPrice": 150},
-]
+sheet_data = data_manager.get_destination_data()
+# sheet_data = [
+#     {"city": "Paris", "iataCode": "CDG", "lowestPrice": 100},
+#     {"city": "Berlin", "iataCode": "BER", "lowestPrice": 150},
+# ]
 
 flight_search = FlightSearch()
 

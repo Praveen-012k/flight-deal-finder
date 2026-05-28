@@ -22,6 +22,7 @@ class DataManager:
         sheet_response = requests.get(url=SHEETY_GET_ENDPOINT,auth=self.authorization)
 
         data = sheet_response.json()
+        print(data)
         self.sheet_data = data["prices"]
         return self.sheet_data
 
